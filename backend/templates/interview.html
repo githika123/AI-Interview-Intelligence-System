@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Interview Page</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Mock Interview</h1>
+
+<h2>Question 1</h2>
+
+<p id="questionText">
+Tell me about yourself
+</p>
+
+<div style="width:300px;
+margin:auto;
+border:1px solid gray;">
+
+<div id="progressBar"
+style="width:25%;
+height:20px;
+background:green;">
+</div>
+
+</div>
+
+<br>
+
+<button type="button" onclick="startRecording()">
+Record Answer
+</button>
+
+<br><br>
+
+<button type="button" onclick="nextQuestion()">
+Next Question
+</button>
+
+<h3>Your Answer:</h3>
+
+<p id="resultText">
+Waiting for speech...
+</p>
+
+<h3>Sentiment:</h3>
+
+<p id="sentimentText">
+Waiting...
+</p>
+
+<h3>Communication Score:</h3>
+
+<p id="scoreText">
+0/100
+</p>
+
+<h3>Filler Words:</h3>
+
+<p id="fillerText">
+None
+</p>
+
+<h3>AI Feedback:</h3>
+
+<p id="feedbackText">
+Waiting...
+</p>
+<h3>Recorded Answer:</h3>
+<div id="audioContainer"></div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}">
+</script>
+
+</body>
+
+</html>
